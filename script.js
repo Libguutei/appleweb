@@ -1,21 +1,21 @@
 let products = [
-  { name: "Vaseline Lip Therapy", category: "lips", image: "img/vaseline.jpg", desc: "Rosy Lips, 20г. Хорчийсон уруулыг зөөлрүүлнэ.", price: 67900 },
-  { name: "Golden Rose Plumped Lips", category: "lips", image: "img/lipgloss.jpg", desc: "Гялтайсан будаг.", price: 18900 },
-  { name: "Улаан уруулын будаг", category: "lips", image: "img/lipstick.jpg", desc: "Тод, сонгодог улаан өнгө.", price: 24900 },
-  { name: "Maybelline Lash Sensational", category: "eyes", image: "img/mascara.jpg", desc: "Сормуус нь дэвбэл нислээ. Үндэсний брэнд, урбан үнэ 29900.", price: 29900 },
-  { name: "Нүдний сүүдэр", category: "eyes", image: "img/eyeshadow.jpg", desc: "Олон өнгөтэй палетк, багстайгаа.", price: 35900 },
-  { name: "Крем хацрын будаг", category: "face", image: "img/blush.jpg", desc: "Хацарт байгалийн туяа өгнө.", price: 19900 },
-  { name: "Нүүрний пудра", category: "face", image: "img/powder.jpg", desc: "Арьсыг гөлгөр харагдуулна.", price: 22900 },
-  { name: "Чийгшүүлэх тос", category: "skin", image: "img/cream.jpg", desc: "Хуурай арьсанд зориулсан өдрийн тос.", price: 27900 },
-  { name: "Гар нүүрний тос", category: "skin", image: "img/cream2.jpg", desc: "Хөнгөн, хурдан шингэдэг.", price: 15900 },
-  { name: "Ягаан хумсны будаг", category: "nails", image: "img/nail-pink.jpg", desc: "Гялалзсан ягаан өнгө.", price: 9900 },
-  { name: "Гялтгануурт хумсны будаг", category: "nails", image: "img/nail-glitter.jpg", desc: "Баярын өдөрт зориулсан гялтгануур.", price: 11900 },
-  { name: "Сонгодог үнэртэн", category: "perfume", image: "img/perfume.jpg", desc: "Цэцгийн зөөлөн үнэр.", price: 89900 },
-  { name: "Үнэртний багц", category: "perfume", image: "img/perfume2.jpg", desc: "Бэлэгт тохиромжтой багц.", price: 119900 },
-  { name: "Dove шампунь", category: "hair", image: "img/shampoo.jpg", desc: "Үсийг зөөлөн, чийглэг болгоно.", price: 16900 },
-  { name: "Үсний сам", category: "hair", image: "img/hairbrush.jpg", desc: "Үсийг тасдахгүй самнана.", price: 12900 },
-  { name: "Будалтын багс", category: "tools", image: "img/brushes.jpg", desc: "Нүүрний будалтын багсны багц.", price: 25900 },
-  { name: "Мэргэжлийн багсны багц", category: "tools", image: "img/brushes2.jpg", desc: "Нүүр, нүдний будалтад бүгдэд нь.", price: 45900 }
+  { name: "Vaseline Lip Therapy", category: "lips", image: "img/vaseline.jpg", price: 67900 },
+  { name: "Golden Rose Plumped Lips", category: "lips", image: "img/lipgloss.jpg", price: 18900 },
+  { name: "Red Lipstick", category: "lips", image: "img/lipstick.jpg", price: 24900 },
+  { name: "Maybelline Lash Sensational", category: "eyes", image: "img/mascara.jpg", price: 29900 },
+  { name: "Eyeshadow Palette", category: "eyes", image: "img/eyeshadow.jpg", price: 35900 },
+  { name: "Cream Blush", category: "face", image: "img/blush.jpg", price: 19900 },
+  { name: "Face Powder", category: "face", image: "img/powder.jpg", price: 22900 },
+  { name: "Moisturizing Cream", category: "skin", image: "img/cream.jpg", price: 27900 },
+  { name: "Hand & Face Cream", category: "skin", image: "img/cream2.jpg", price: 15900 },
+  { name: "Pink Nail Polish", category: "nails", image: "img/nail-pink.jpg", price: 9900 },
+  { name: "Glitter Nail Polish", category: "nails", image: "img/nail-glitter.jpg", price: 11900 },
+  { name: "Classic Perfume", category: "perfume", image: "img/perfume.jpg", price: 89900 },
+  { name: "Perfume Set", category: "perfume", image: "img/perfume2.jpg", price: 119900 },
+  { name: "Dove Shampoo", category: "hair", image: "img/shampoo.jpg", price: 16900 },
+  { name: "Hairbrush", category: "hair", image: "img/hairbrush.jpg", price: 12900 },
+  { name: "Makeup Brushes", category: "tools", image: "img/brushes.jpg", price: 25900 },
+  { name: "Pro Brush Set", category: "tools", image: "img/brushes2.jpg", price: 45900 }
 ];
 
 let counts = [];
@@ -38,7 +38,6 @@ function showProducts(category) {
         <div class="card">
           <img src="${p.image}" alt="${p.name}">
           <h3>${p.name}</h3>
-          <p class="desc">${p.desc}</p>
           <p class="price">${money(p.price)}</p>
           <div class="counter">
             <button onclick="change(${i}, -1)">-</button>
