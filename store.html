@@ -23,44 +23,19 @@
   <section class="section">
     <h1 class="page-title">Shop</h1>
 
-    <div class="cards">
-      <div class="card">
-        <img src="img/vaseline.jpg" alt="Vaseline">
-        <h3>Vaseline Lip Therapy</h3>
-        <p class="desc">Rosy Lips, 20г. Хорчийсон уруулыг зөөлрүүлнэ.</p>
-        <p class="price">67,900₮</p>
-        <div class="counter">
-          <button onclick="change(0, -1)">-</button>
-          <span id="count0">0</span>
-          <button onclick="change(0, 1)">+</button>
-        </div>
-      </div>
-
-      <div class="card">
-        <img src="img/lipgloss.jpg" alt="Lip gloss">
-        <h3>Golden Rose Plumped Lips</h3>
-        <p class="desc">Гялтайсан будаг.</p>
-        <p class="price">18,900₮</p>
-        <div class="counter">
-          <button onclick="change(1, -1)">-</button>
-          <span id="count1">0</span>
-          <button onclick="change(1, 1)">+</button>
-        </div>
-      </div>
-
-      <div class="card">
-        <img src="img/mascara.jpg" alt="Mascara">
-        <h3>Maybelline Lash Sensational</h3>
-        <p class="desc">Сормуус нь дэвбэл нислээ.</p>
-         <p class="desc">Үндэсний брэнд, урбан үнэ 29900.</p>
-        <p class="price">29,900₮</p>
-        <div class="counter">
-          <button onclick="change(2, -1)">-</button>
-          <span id="count2">0</span>
-          <button onclick="change(2, 1)">+</button>
-        </div>
-      </div>
+    <div class="filters">
+      <button class="filter" data-category="all" onclick="showProducts('all')">Бүгд</button>
+      <button class="filter" data-category="lips" onclick="showProducts('lips')">Уруул</button>
+      <button class="filter" data-category="eyes" onclick="showProducts('eyes')">Нүд</button>
+      <button class="filter" data-category="face" onclick="showProducts('face')">Нүүр</button>
+      <button class="filter" data-category="skin" onclick="showProducts('skin')">Арьс арчилгаа</button>
+      <button class="filter" data-category="nails" onclick="showProducts('nails')">Хумс</button>
+      <button class="filter" data-category="perfume" onclick="showProducts('perfume')">Үнэртэн</button>
+      <button class="filter" data-category="hair" onclick="showProducts('hair')">Үс</button>
+      <button class="filter" data-category="tools" onclick="showProducts('tools')">Багаж</button>
     </div>
+
+    <div class="cards" id="cards"></div>
 
     <div class="total-box">
       <p>Total: <b id="total">0₮</b></p>
@@ -68,7 +43,7 @@
     </div>
   </section>
 
-  <footer class="footer">© 2026 Beauty Shop</footer>
+  <footer class="footer">© 2026 Beauty Shop · <a href="credits.html">Зургийн эх сурвалж</a></footer>
 
   <script src="script.js"></script>
 </body>
