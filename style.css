@@ -108,20 +108,20 @@ img {
 }
 
 .preview-list {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
 
 .preview {
-  flex: 1;
   font-size: 14px;
 }
 
 .preview img {
+  display: block;
   width: 100%;
-  height: 240px;
-  object-fit: contain;
-  background: #f6f6f6;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
 }
 
 .preview:hover p {
@@ -157,21 +157,21 @@ img {
 }
 
 .cards {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
 
 .card {
-  flex: 1;
   display: flex;
   flex-direction: column;
 }
 
 .card img {
+  display: block;
   width: 100%;
-  height: 260px;
-  object-fit: contain;
-  background: #f6f6f6;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
 }
 
 .card h3 {
@@ -258,6 +258,7 @@ img {
 
   .hero-img {
     width: 100%;
+    max-width: 480px;
   }
 
   .section {
@@ -265,8 +266,11 @@ img {
   }
 
   .preview-list,
-  .features,
   .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .features {
     flex-direction: column;
   }
 
@@ -274,5 +278,24 @@ img {
     flex-direction: column;
     align-items: flex-start;
     gap: 16px;
+  }
+}
+
+@media (max-width: 500px) {
+  .logo {
+    font-size: 16px;
+  }
+
+  .links {
+    gap: 12px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .preview-list,
+  .cards {
+    grid-template-columns: 1fr;
   }
 }
